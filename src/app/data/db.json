@@ -1,0 +1,242 @@
+{
+  "users": [
+    {
+      "id": "USER001",
+      "name": "Hemant Kumar",
+      "user_type": "user",
+      "policies": [
+        {
+          "id": "POL001",
+          "policy_number": "PP000357",
+          "policy_type": "Life Insurance",
+          "premium_amount": "12000",
+          "coverage_amount": "72000",
+          "start_date": "01/08/2024",
+          "end_date": "01/08/2034",
+          "status": "Issued",
+          "created_date": "01/08/2024",
+          "last_modified_date": "01/08/2024"
+        },
+        {
+          "id": "POL002",
+          "policy_number": "PP000358",
+          "policy_type": "Health Insurance",
+          "premium_amount": "8000",
+          "coverage_amount": "50000",
+          "start_date": "15/09/2024",
+          "end_date": "15/09/2034",
+          "status": "Active",
+          "created_date": "15/09/2024",
+          "last_modified_date": "15/09/2024"
+        }
+      ]
+    },
+    {
+      "id": "USER002",
+      "name": "Tanay Seth",
+      "user_type": "admin",
+      "policies": [
+        {
+          "id": "POL003",
+          "policy_number": "PP000123",
+          "policy_type": "Health Insurance",
+          "premium_amount": "15000",
+          "coverage_amount": "95000",
+          "start_date": "02/08/2024",
+          "end_date": "02/08/2034",
+          "status": "Active",
+          "created_date": "02/08/2024",
+          "last_modified_date": "02/08/2024"
+        }
+      ]
+    },
+    {
+      "id": "USER003",
+      "name": "Anushka Shetty",
+      "user_type": "user",
+      "policies": [
+        {
+          "id": "POL004",
+          "policy_number": "PP000095",
+          "policy_type": "Term Insurance",
+          "premium_amount": "18000",
+          "coverage_amount": "120000",
+          "start_date": "03/08/2024",
+          "end_date": "03/08/2034",
+          "status": "Active",
+          "created_date": "03/08/2024",
+          "last_modified_date": "03/08/2024"
+        },
+        {
+          "id": "POL005",
+          "policy_number": "PP000096",
+          "policy_type": "Life Insurance",
+          "premium_amount": "25000",
+          "coverage_amount": "200000",
+          "start_date": "10/10/2024",
+          "end_date": "10/10/2023",
+          "status": "Expired",
+          "created_date": "10/10/2024",
+          "last_modified_date": "10/10/2024"
+        }
+      ]
+    },
+    {
+      "id": "USER004",
+      "name": "Dilip Jadhav",
+      "user_type": "user",
+      "policies": [
+        {
+          "id": "POL006",
+          "policy_number": "PP000248",
+          "policy_type": "Life Insurance",
+          "premium_amount": "14000",
+          "coverage_amount": "88000",
+          "start_date": "04/08/2024",
+          "end_date": "04/08/2034",
+          "status": "Active",
+          "created_date": "04/08/2024",
+          "last_modified_date": "04/08/2024"
+        }
+      ]
+    },
+    {
+      "id": "USER005",
+      "name": "Vikram Mittal",
+      "user_type": "admin",
+      "policies": [
+        {
+          "id": "POL007",
+          "policy_number": "PP000159",
+          "policy_type": "Health Insurance",
+          "premium_amount": "11000",
+          "coverage_amount": "67000",
+          "start_date": "05/08/2024",
+          "end_date": "05/08/2034",
+          "status": "Active",
+          "created_date": "05/08/2024",
+          "last_modified_date": "05/08/2024"
+        },
+        {
+          "id": "POL008",
+          "policy_number": "PP000492",
+          "policy_type": "Life Insurance",
+          "premium_amount": "19000",
+          "coverage_amount": "112000",
+          "start_date": "07/08/2024",
+          "end_date": "07/08/2034",
+          "status": "Active",
+          "created_date": "07/08/2024",
+          "last_modified_date": "07/08/2024"
+        }
+      ]
+    },
+    {
+      "id": "USER006",
+      "name": "Sanjana Shah",
+      "user_type": "user",
+      "policies": [
+        {
+          "id": "POL009",
+          "policy_number": "PP000371",
+          "policy_type": "Term Insurance",
+          "premium_amount": "16000",
+          "coverage_amount": "95000",
+          "start_date": "06/08/2024",
+          "end_date": "06/08/2034",
+          "status": "Active",
+          "created_date": "06/08/2024",
+          "last_modified_date": "06/08/2024"
+        },
+        {
+          "id": "POL010",
+          "policy_number": "PP000583",
+          "policy_type": "Health Insurance",
+          "premium_amount": "17000",
+          "coverage_amount": "100000",
+          "start_date": "08/08/2024",
+          "end_date": "08/08/2022",
+          "status": "Expired",
+          "created_date": "08/08/2024",
+          "last_modified_date": "08/08/2024"
+        }
+      ]
+    },
+    {
+      "id": "USER007",
+      "name": "Rahul Sharma",
+      "user_type": "user",
+      "policies": [
+        {
+          "id": "POL011",
+          "policy_number": "PP000456",
+          "policy_type": "Term Insurance",
+          "premium_amount": "22000",
+          "coverage_amount": "150000",
+          "start_date": "09/08/2024",
+          "end_date": "09/08/2034",
+          "status": "Active",
+          "created_date": "09/08/2024",
+          "last_modified_date": "09/08/2024"
+        }
+      ]
+    },
+    {
+      "id": "USER008",
+      "name": "Priya Gupta",
+      "user_type": "user",
+      "policies": [
+        {
+          "id": "POL012",
+          "policy_number": "PP000789",
+          "policy_type": "Life Insurance",
+          "premium_amount": "13000",
+          "coverage_amount": "80000",
+          "start_date": "10/08/2024",
+          "end_date": "10/08/2034",
+          "status": "Active",
+          "created_date": "10/08/2024",
+          "last_modified_date": "10/08/2024"
+        }
+      ]
+    },
+    {
+      "id": "USER009",
+      "name": "Amit Patel",
+      "user_type": "user",
+      "policies": [
+        {
+          "id": "POL013",
+          "policy_number": "PP000321",
+          "policy_type": "Health Insurance",
+          "premium_amount": "20000",
+          "coverage_amount": "125000",
+          "start_date": "11/08/2024",
+          "end_date": "11/08/2034",
+          "status": "Active",
+          "created_date": "11/08/2024",
+          "last_modified_date": "11/08/2024"
+        }
+      ]
+    },
+    {
+      "id": "USER010",
+      "name": "Sneha Reddy",
+      "user_type": "user",
+      "policies": [
+        {
+          "id": "POL014",
+          "policy_number": "PP000654",
+          "policy_type": "Term Insurance",
+          "premium_amount": "15000",
+          "coverage_amount": "90000",
+          "start_date": "12/08/2024",
+          "end_date": "12/08/2034",
+          "status": "Active",
+          "created_date": "12/08/2024",
+          "last_modified_date": "12/08/2024"
+        }
+      ]
+    }
+  ]
+}

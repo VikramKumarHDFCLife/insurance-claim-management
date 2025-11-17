@@ -1,6 +1,7 @@
 "use client";
 
-import LoginModal from "../components/Auth/LoginModal";
+import LoginModal from "./LoginModal";
+
 
 export default function Home() {
   return <LoginModal />;
